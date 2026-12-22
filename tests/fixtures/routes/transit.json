@@ -1,0 +1,20 @@
+{
+  "duration": "1980s",
+  "distanceMeters": 7400,
+  "localizedValues": { "transitFare": { "text": "$3.00" } },
+  "legs": [{ "steps": [
+    { "distanceMeters": 120, "staticDuration": "90s", "travelMode": "WALK", "navigationInstruction": { "instructions": "Head east on E 13th St" }, "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9859, 40.7321], [-73.9850, 40.7318]] } } },
+    { "distanceMeters": 250, "staticDuration": "210s", "travelMode": "WALK", "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9850, 40.7318], [-73.9816, 40.7307]] } } },
+    { "distanceMeters": 2100, "staticDuration": "360s", "travelMode": "TRANSIT", "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9816, 40.7307], [-73.9903, 40.7348]] } },
+      "transitDetails": { "headsign": "8 Av", "stopCount": 3,
+        "stopDetails": { "departureStop": { "name": "1 Av" }, "arrivalStop": { "name": "14 St - Union Sq" } },
+        "localizedValues": { "departureTime": { "time": { "text": "8:31 AM" } }, "arrivalTime": { "time": { "text": "8:37 AM" } } },
+        "transitLine": { "name": "Canarsie Line", "nameShort": "L", "color": "#a7a9ac", "textColor": "#000000", "vehicle": { "type": "SUBWAY" } } } },
+    { "distanceMeters": 80, "staticDuration": "120s", "travelMode": "WALK", "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9903, 40.7348], [-73.9905, 40.7350]] } } },
+    { "distanceMeters": 4600, "staticDuration": "720s", "travelMode": "TRANSIT", "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9905, 40.7350], [-73.9772, 40.7527]] } },
+      "transitDetails": { "headsign": "Woodlawn", "stopCount": 2,
+        "stopDetails": { "departureStop": { "name": "14 St - Union Sq" }, "arrivalStop": { "name": "Grand Central - 42 St" } },
+        "transitLine": { "name": "Lexington Avenue Express", "nameShort": "4", "color": "#00933c", "vehicle": { "type": "SUBWAY" } } } },
+    { "distanceMeters": 300, "staticDuration": "300s", "travelMode": "WALK", "polyline": { "geoJsonLinestring": { "coordinates": [[-73.9772, 40.7527], [-73.9750, 40.7540]] } } }
+  ] }]
+}
